@@ -28,13 +28,13 @@ export const quintaConfig = {
     encodeURIComponent("San Juan del Sur, Nicaragua"),
 
   /** Teléfono visible. Déjalo vacío ("") para ocultarlo. Ej: "+505 8888 8888" */
-  telefono: "",
+  telefono: "+505 8583 0712",
 
   /**
    * WhatsApp con código de país, sin "+" ni espacios.
    * Ej: "50577778888"
    */
-  whatsapp: "[TU_NUMERO_WHATSAPP]",
+  whatsapp: "50585830712",
 
   /** Mensaje predeterminado al tocar cualquier botón de reserva */
   mensajeWhatsapp:

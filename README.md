@@ -21,8 +21,9 @@ Todo lo variable vive en `src/config/quintaConfig.ts`:
 - `avisoDemo` — barra de aviso de demostración
 - `seo` — título y descripción de la pestaña y de la vista previa al compartir
 
-> **Pendiente:** reemplazar `[TU_NUMERO_WHATSAPP]` en `whatsapp` por el número
-> real (ej. `50577778888`).
+> **Configurado:** `whatsapp` = `50585830712` (número real del demo) y
+> `telefono` = `+505 8583 0712`. Pon `telefono: ""` si quieres ocultar el
+> enlace de llamada y dejar solo el botón de WhatsApp.
 
 ## Desarrollo
 
