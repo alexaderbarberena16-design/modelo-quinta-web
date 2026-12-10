@@ -1,0 +1,93 @@
+<!--
+  Vista previa para compartir (og:image) — 1200 x 630.
+
+  Para regenerarla:
+    1. Edita aquí el nombre, el eslogan y el texto del aviso.
+    2. Cambia la foto por ../src/assets/photos/<tu-foto>.jpg
+    3. Abre este archivo en el navegador a 1200x630 y captura la pantalla,
+       o ejecuta Playwright apuntando a file://.../scripts/og-image.html
+       con viewport 1200x630 y guarda el resultado como public/og-quinta.jpg
+       (JPEG, 1200x630).
+-->
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<title>og</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Manrope:wght@300;400;500&display=swap" rel="stylesheet" />
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: 1200px; height: 630px; overflow: hidden; }
+  body {
+    position: relative;
+    font-family: "Manrope", system-ui, sans-serif;
+    background: #1e2c38;
+    color: #fff;
+  }
+  img.foto {
+    position: absolute; inset: 0;
+    width: 100%; height: 100%;
+    object-fit: cover; object-position: 50% 55%;
+  }
+  .capa {
+    position: absolute; inset: 0;
+    background:
+      linear-gradient(90deg, rgba(20,30,40,.94) 0%, rgba(20,30,40,.86) 38%, rgba(20,30,40,.42) 72%, rgba(20,30,40,.18) 100%),
+      linear-gradient(0deg, rgba(20,30,40,.55) 0%, rgba(20,30,40,0) 45%);
+  }
+  .contenido {
+    position: absolute; inset: 0;
+    padding: 64px 72px;
+    display: flex; flex-direction: column; justify-content: space-between;
+  }
+  .aviso {
+    display: inline-flex; align-items: center; gap: 12px;
+    font-size: 13px; letter-spacing: .22em; text-transform: uppercase;
+    color: rgba(255,255,255,.82);
+  }
+  .aviso::before {
+    content: ""; width: 34px; height: 1px; background: #f2d7ac;
+  }
+  h1 {
+    font-family: "Cormorant Garamond", Georgia, serif;
+    font-weight: 500;
+    font-size: 104px;
+    line-height: .92;
+    letter-spacing: -.01em;
+    text-shadow: 0 2px 30px rgba(0,0,0,.35);
+  }
+  .linea { width: 72px; height: 2px; background: #f2d7ac; margin: 30px 0 26px; }
+  .eslogan {
+    font-size: 25px; font-weight: 300; line-height: 1.45;
+    color: rgba(255,255,255,.9);
+    max-width: 620px;
+  }
+  .pie {
+    display: flex; align-items: center; justify-content: space-between;
+    font-size: 15px; letter-spacing: .16em; text-transform: uppercase;
+    color: rgba(255,255,255,.66);
+  }
+  .pie .marca { color: rgba(255,255,255,.9); letter-spacing: .3em; }
+</style>
+</head>
+<body>
+  <img class="foto" src="../src/assets/photos/piscina-casa.jpg" alt="" />
+  <div class="capa"></div>
+  <div class="contenido">
+    <div class="aviso">Sitio modelo de demostración</div>
+
+    <div>
+      <h1>Quinta<br />El Mirador</h1>
+      <div class="linea"></div>
+      <p class="eslogan">Tu espacio privado de descanso con piscina, áreas verdes y ambiente familiar</p>
+    </div>
+
+    <div class="pie">
+      <span>Modelo web para quintas, fincas y casas de playa</span>
+      <span class="marca">Nicaragua</span>
+    </div>
+  </div>
+</body>
+</html>
