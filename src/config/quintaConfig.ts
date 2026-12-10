@@ -41,7 +41,7 @@ export const quintaConfig = {
     "Hola, vi el modelo web de la quinta y me gustaría cotizar una página así para mi propiedad.",
 
   /** URL oficial del sitio (para las etiquetas og:url / og:image) */
-  sitioUrl: "https://modelo-quinta.vercel.app",
+  sitioUrl: "https://demo-web-casa-de-playa.vercel.app",
 
   /** Aviso discreto de demostración en la parte superior */
   avisoDemo:
